@@ -19,20 +19,43 @@ A terminal-based roguelike dungeon crawler built in Python. Procedurally generat
 - **Multiple floors** — descend deeper, face tougher enemies
 - **Linux-themed flavor text** — sudo commands, process signals, and terminal humor
 
-## Quick Start
+## Installation
+
+### Snap (recommended on Linux)
+
+```bash
+sudo snap install sudo-survive
+```
+
+### pip
+
+```bash
+pip install sudo-survive
+```
+
+### From source
 
 ```bash
 git clone git@github.com:myselfAbdullah007/sudo-survive.git
 cd sudo-survive
-python3 main.py
+pip install .
+sudo-survive
 ```
 
-No dependencies required — uses only Python's built-in `curses` library.
+### Run without installing
+
+```bash
+git clone git@github.com:myselfAbdullah007/sudo-survive.git
+cd sudo-survive
+python3 -m sudo_survive
+```
 
 **Requirements:**
 - Python 3.10+
 - Terminal at least 60 columns wide and 30 rows tall
 - A terminal that supports colors (most modern terminals do)
+
+No external dependencies — uses only Python's built-in `curses` library.
 
 ## How to Play
 
@@ -132,15 +155,30 @@ XP required per level increases as you progress.
 
 ```
 sudo-survive/
-├── main.py          Entry point, curses initialization
-├── engine.py        Game loop, input handling, turn processing
-├── dungeon.py       Procedural dungeon generation
-├── entities.py      Player and enemy classes, AI behavior
-├── items.py         Item definitions, inventory, equipment
-├── combat.py        Damage calculation, combat actions
-├── renderer.py      Terminal rendering, HUD, menus
-├── constants.py     Game configuration and balance values
-└── README.md
+├── pyproject.toml          Package metadata and build config
+├── snap/
+│   └── snapcraft.yaml      Snap package definition
+├── LICENSE
+├── README.md
+└── sudo_survive/
+    ├── __init__.py          Package version
+    ├── __main__.py          python -m sudo_survive support
+    ├── main.py              Entry point, curses initialization
+    ├── engine.py            Game loop, input handling, turn processing
+    ├── dungeon.py           Procedural dungeon generation
+    ├── entities.py          Player and enemy classes, AI behavior
+    ├── items.py             Item definitions, inventory, equipment
+    ├── combat.py            Damage calculation, combat actions
+    ├── renderer.py          Terminal rendering, HUD, menus
+    └── constants.py         Game configuration and balance values
+```
+
+## Building the Snap
+
+```bash
+sudo snap install snapcraft --classic
+snapcraft
+sudo snap install sudo-survive_*.snap --devmode
 ```
 
 ## License

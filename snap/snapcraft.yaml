@@ -1,0 +1,30 @@
+name: sudo-survive
+base: core24
+version: '1.0.0'
+summary: Terminal roguelike dungeon crawler with Linux-themed humor
+description: |
+  Sudo Survive is a terminal-based roguelike dungeon crawler.
+  Features procedurally generated dungeons, turn-based combat,
+  permadeath, XP/leveling, an equipment system, enemy AI,
+  and a Linux-themed sense of humor throughout.
+
+  Run it in any terminal — no GUI required.
+
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+  arm64:
+
+parts:
+  sudo-survive:
+    plugin: python
+    source: .
+    python-packages:
+      - setuptools
+      - wheel
+
+apps:
+  sudo-survive:
+    command: bin/sudo-survive

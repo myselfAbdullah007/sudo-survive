@@ -3,7 +3,7 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field
 
-from constants import (
+from .constants import (
     MAP_HEIGHT,
     MAP_WIDTH,
     MAX_ROOM_SIZE,

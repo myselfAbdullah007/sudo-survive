@@ -4,7 +4,7 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field
 
-from constants import (
+from .constants import (
     ATTACK_PER_LEVEL,
     DEFENSE_PER_LEVEL,
     ENEMY_CHASE_RADIUS,
@@ -22,7 +22,7 @@ from constants import (
     TILE_STAIRS_DOWN,
     XP_PER_LEVEL,
 )
-from items import Equipment, Inventory
+from .items import Equipment, Inventory
 
 
 @dataclass

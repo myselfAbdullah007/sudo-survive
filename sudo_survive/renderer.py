@@ -4,7 +4,7 @@ from __future__ import annotations
 import curses
 from collections import deque
 
-from constants import (
+from .constants import (
     ColorPair,
     MESSAGE_LOG_HEIGHT,
     SYMBOL_ARMOR,
@@ -19,9 +19,9 @@ from constants import (
     TILE_WALL,
     ItemCategory,
 )
-from dungeon import DungeonFloor
-from entities import Enemy, Player
-from items import Item
+from .dungeon import DungeonFloor
+from .entities import Enemy, Player
+from .items import Item
 
 
 class MessageLog:

@@ -8,3 +8,9 @@ dist/
 build/
 .env
 .venv/
+
+# Snap build artifacts
+*.snap
+parts/
+stage/
+prime/

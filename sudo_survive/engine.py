@@ -4,14 +4,14 @@ from __future__ import annotations
 import curses
 import random
 
-from combat import (
+from .combat import (
     enemy_attacks_player,
     equip_item,
     player_attacks_enemy,
     use_potion,
     use_scroll_of_fire,
 )
-from constants import (
+from .constants import (
     ColorPair,
     KEY_DESCEND,
     KEY_DOWN,
@@ -34,16 +34,16 @@ from constants import (
     ItemCategory,
     ScrollEffect,
 )
-from dungeon import DungeonFloor, generate_floor, get_room_floor_positions
-from entities import (
+from .dungeon import DungeonFloor, generate_floor, get_room_floor_positions
+from .entities import (
     Enemy,
     Player,
     create_enemy_for_floor,
     get_enemy_at,
     move_enemy,
 )
-from items import Item, create_item_for_floor, get_item_at
-from renderer import (
+from .items import Item, create_item_for_floor, get_item_at
+from .renderer import (
     MessageLog,
     render_game,
     render_game_over,

@@ -4,8 +4,8 @@ from __future__ import annotations
 import curses
 import sys
 
-from constants import init_colors
-from engine import run_game
+from .constants import init_colors
+from .engine import run_game
 
 MINIMUM_TERMINAL_WIDTH = 60
 MINIMUM_TERMINAL_HEIGHT = 30
@@ -32,7 +32,7 @@ def main(stdscr: curses.window) -> None:
     run_game(stdscr)
 
 
-if __name__ == "__main__":
+def entry() -> None:
     try:
         curses.wrapper(main)
     except KeyboardInterrupt:
@@ -40,3 +40,7 @@ if __name__ == "__main__":
     finally:
         print("Thanks for playing Sudo Survive!")
         sys.exit(0)
+
+
+if __name__ == "__main__":
+    entry()

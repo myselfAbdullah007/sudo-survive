@@ -3,9 +3,9 @@ from __future__ import annotations
 
 import random
 
-from constants import DAMAGE_RANDOM_RANGE, FIREBALL_RADIUS, MIN_DAMAGE
-from entities import Enemy, Player
-from items import Item, ItemCategory
+from .constants import DAMAGE_RANDOM_RANGE, FIREBALL_RADIUS, MIN_DAMAGE
+from .entities import Enemy, Player
+from .items import Item, ItemCategory
 
 
 def calculate_damage(attacker_attack: int, defender_defense: int) -> int:
