@@ -1,6 +1,7 @@
 name: sudo-survive
 base: core24
 version: '1.0.0'
+title: Sudo Survive
 summary: Terminal roguelike dungeon crawler with Linux-themed humor
 description: |
   Sudo Survive is a terminal-based roguelike dungeon crawler.
@@ -9,6 +10,11 @@ description: |
   and a Linux-themed sense of humor throughout.
 
   Run it in any terminal — no GUI required.
+license: MIT
+contact: myselfabdullah007@gmail.com
+issues: https://github.com/myselfAbdullah007/sudo-survive/issues
+source-code: https://github.com/myselfAbdullah007/sudo-survive
+website: https://github.com/myselfAbdullah007/sudo-survive
 
 grade: stable
 confinement: strict
